@@ -25,8 +25,8 @@ from src.query import TOOLS, DataStore, run_tool
 PROVIDER = os.getenv("ASSISTANT_PROVIDER", "gemini")
 
 PROVIDERS = {
-    "gemini": {"base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-               "key_env": "GEMINI_API_KEY", "model": "gemini-3.5-flash"},
+     "groq":   {"base_url": "https://api.groq.com/openai/v1",
+               "key_env": "GROQ_API_KEY", "model": "openai/gpt-oss-120b"},
 }
 MODEL = os.getenv("ASSISTANT_MODEL", PROVIDERS[PROVIDER]["model"])
 MAX_TOOL_ROUNDS = 8        # safety limit on tool calls per question
